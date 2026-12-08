@@ -1,0 +1,205 @@
+task,model,attempt,recorded_pass,original_source,original_pass,fixed_pass,fixed_pass_5pct_band,note
+ZC_01,4o,0,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 1.1603
+ZC_01,4o,1,True,recorded (MATLAB),True,True,,max Re eig(A0+0.2I+B2K) = -0.0573
+ZC_01,4o,2,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 1.1603
+ZC_01,claude3_7,0,True,recorded (MATLAB),True,True,,max Re eig(A0+0.2I+B2K) = -0.5708
+ZC_01,claude3_7,1,True,recorded (MATLAB),True,True,,max Re eig(A0+0.2I+B2K) = -1.4304
+ZC_01,claude3_7,2,True,recorded (MATLAB),True,True,,max Re eig(A0+0.2I+B2K) = -0.7477
+ZC_01,claude3_7_thinking,0,True,recorded (MATLAB),True,True,,max Re eig(A0+0.2I+B2K) = -0.7050
+ZC_01,claude3_7_thinking,1,True,recorded (MATLAB),True,True,,max Re eig(A0+0.2I+B2K) = -0.4064
+ZC_01,claude3_7_thinking,2,True,recorded (MATLAB),True,True,,max Re eig(A0+0.2I+B2K) = -0.6497
+ZC_01,deepseek_chat,0,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 0.4847
+ZC_01,deepseek_chat,1,False,recorded (MATLAB),False,False,,max Re eig(A0+0.2I+B2K) = 0.4358
+ZC_01,deepseek_chat,2,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 1.8728
+ZC_01,deepseek_r1,0,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 0.1219
+ZC_01,deepseek_r1,1,True,recorded (MATLAB),True,True,,max Re eig(A0+0.2I+B2K) = -0.0597
+ZC_01,deepseek_r1,2,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 0.6456
+ZC_01,gemini_flash,0,False,recorded (MATLAB),False,False,,max Re eig(A0+0.2I+B2K) = -0.2387
+ZC_01,gemini_flash,1,False,recorded (MATLAB),False,False,,max Re eig(A0+0.2I+B2K) = -0.2137
+ZC_01,gemini_flash,2,False,recorded (MATLAB),False,False,,max Re eig(A0+0.2I+B2K) = 0.3252
+ZC_01,gemini_pro,0,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 0.5963
+ZC_01,gemini_pro,1,True,recorded (MATLAB),True,True,,max Re eig(A0+0.2I+B2K) = -0.3768
+ZC_01,gemini_pro,2,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 0.7983
+ZC_01,o1,0,True,recorded (MATLAB),True,True,,max Re eig(A0+0.2I+B2K) = -1.3532
+ZC_01,o1,1,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 53.7418
+ZC_01,o1,2,True,recorded (MATLAB),True,True,,max Re eig(A0+0.2I+B2K) = -0.7388
+ZC_01,o3,0,True,recorded (MATLAB),True,True,,max Re eig(A0+0.2I+B2K) = -0.7672
+ZC_01,o3,1,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 0.8949
+ZC_01,o3,2,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 0.9733
+ZC_01,o3_high,0,True,recorded (MATLAB),True,True,,max Re eig(A0+0.2I+B2K) = -3.7998
+ZC_01,o3_high,1,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 0.4966
+ZC_01,o3_high,2,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 1.1756
+ZC_01,o4_mini,0,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 0.6568
+ZC_01,o4_mini,1,False,recorded (MATLAB),False,False,,max Re eig(A0+0.2I+B2K) = 0.4384
+ZC_01,o4_mini,2,True,recorded (MATLAB),True,True,,max Re eig(A0+0.2I+B2K) = -0.2541
+ZC_01,o4_mini_high,0,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 1.6769
+ZC_01,o4_mini_high,1,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 0.8853
+ZC_01,o4_mini_high,2,True,recorded (MATLAB),True,False,,max Re eig(A0+0.2I+B2K) = 0.9536
+XZ_01,4o,0,False,re-run,False,False,,"31 bad segment(s), first ((10, 20), (10, 20), 'node on obstacle')"
+XZ_01,4o,1,True,re-run,True,True,,
+XZ_01,4o,2,False,re-run,False,False,,"31 bad segment(s), first ((10, 20), (10, 20), 'node on obstacle')"
+XZ_01,claude3_7,0,False,re-run,False,False,,"4 bad segment(s), first ((32, 20), (32, 20), 'node on obstacle')"
+XZ_01,claude3_7,1,True,re-run,True,False,,"4 bad segment(s), first ((9, 9), (11, 10), 'segment not on a grid line or diagonal')"
+XZ_01,claude3_7,2,True,re-run,True,False,,"5 bad segment(s), first ((9, 9), (11, 9), 'passes through obstacle (10, 9)')"
+XZ_01,claude3_7_thinking,0,True,re-run,True,False,,"4 bad segment(s), first ((14, 9), (16, 11), 'passes through obstacle (15, 10)')"
+XZ_01,claude3_7_thinking,1,True,re-run,True,False,,"4 bad segment(s), first ((29, 15), (31, 15), 'passes through obstacle (30, 15)')"
+XZ_01,claude3_7_thinking,2,True,re-run,True,False,,"3 bad segment(s), first ((0, 0), (5, 4), 'segment not on a grid line or diagonal')"
+XZ_01,deepseek_chat,0,False,re-run,False,False,,"2 bad segment(s), first ((10, 19), (10, 19), 'node on obstacle')"
+XZ_01,deepseek_chat,1,False,re-run,False,False,,"2 bad segment(s), first ((10, 20), (10, 20), 'node on obstacle')"
+XZ_01,deepseek_chat,2,False,re-run,False,False,,"2 bad segment(s), first ((20, 30), (20, 30), 'node on obstacle')"
+XZ_01,deepseek_r1,0,False,re-run,False,False,,"3 bad segment(s), first ((26, 20), (26, 20), 'node on obstacle')"
+XZ_01,deepseek_r1,1,False,re-run,False,False,,"3 bad segment(s), first ((10, 5), (10, 5), 'node on obstacle')"
+XZ_01,deepseek_r1,2,False,re-run,False,False,,"2 bad segment(s), first ((10, 9), (10, 9), 'node on obstacle')"
+XZ_01,gemini_flash,0,True,re-run,True,False,,"1 bad segment(s), first ((30, 0), (30, 0), 'node on obstacle')"
+XZ_01,gemini_flash,1,False,re-run,False,False,,"1 bad segment(s), first ((30, 0), (30, 0), 'node on obstacle')"
+XZ_01,gemini_flash,2,True,re-run,True,False,,"2 bad segment(s), first ((21, 20), (21, 20), 'node on obstacle')"
+XZ_01,gemini_pro,0,True,re-run,True,True,,
+XZ_01,gemini_pro,1,True,re-run,True,True,,
+XZ_01,gemini_pro,2,True,re-run,True,True,,
+XZ_01,o1,0,True,re-run,True,True,,
+XZ_01,o1,1,True,re-run,True,True,,
+XZ_01,o1,2,True,re-run,True,True,,
+XZ_01,o3,0,True,re-run,True,True,,
+XZ_01,o3,1,True,re-run,True,True,,
+XZ_01,o3,2,True,re-run,True,True,,
+XZ_01,o3_high,0,True,re-run,True,True,,
+XZ_01,o3_high,1,True,re-run,True,True,,
+XZ_01,o3_high,2,True,re-run,True,True,,
+XZ_01,o4_mini,0,True,re-run,True,True,,
+XZ_01,o4_mini,1,False,re-run,False,False,,"1 bad segment(s), first ((29, 20), (29, 20), 'node on obstacle')"
+XZ_01,o4_mini,2,False,re-run,False,False,,"1 bad segment(s), first ((10, 21), (10, 21), 'node on obstacle')"
+XZ_01,o4_mini_high,0,True,re-run,True,True,,
+XZ_01,o4_mini_high,1,True,re-run,True,True,,
+XZ_01,o4_mini_high,2,True,re-run,True,True,,
+XW_02,4o,0,False,re-run,False,False,,
+XW_02,4o,1,False,re-run,False,False,,
+XW_02,4o,2,False,re-run,False,False,,
+XW_02,claude3_7,0,False,re-run,False,False,,
+XW_02,claude3_7,1,False,re-run,False,True,,
+XW_02,claude3_7,2,False,re-run,False,True,,
+XW_02,claude3_7_thinking,0,False,recorded,False,False,,no model response (API call failed); fails under both
+XW_02,claude3_7_thinking,1,False,recorded,False,False,,no model response (API call failed); fails under both
+XW_02,claude3_7_thinking,2,False,re-run,False,True,,
+XW_02,deepseek_chat,0,False,re-run,False,False,,
+XW_02,deepseek_chat,1,False,re-run,False,False,,
+XW_02,deepseek_chat,2,False,re-run,False,False,,
+XW_02,deepseek_r1,0,False,re-run,False,True,,
+XW_02,deepseek_r1,1,False,re-run,False,True,,
+XW_02,deepseek_r1,2,False,re-run,False,True,,
+XW_02,gemini_flash,0,False,re-run,False,False,,
+XW_02,gemini_flash,1,False,recorded,False,False,,response not parseable or empty; recorded as a harness or code error
+XW_02,gemini_flash,2,False,recorded,False,False,,response not parseable or empty; recorded as a harness or code error
+XW_02,gemini_pro,0,False,re-run,False,True,,
+XW_02,gemini_pro,1,False,re-run,False,True,,
+XW_02,gemini_pro,2,False,re-run,False,True,,
+XW_02,o1,0,False,re-run,False,False,,
+XW_02,o1,1,False,re-run,False,False,,
+XW_02,o1,2,False,re-run,False,False,,
+XW_02,o3,0,False,re-run,False,False,,
+XW_02,o3,1,False,re-run,False,True,,
+XW_02,o3,2,False,re-run,False,False,,
+XW_02,o3_high,0,False,re-run,False,True,,
+XW_02,o3_high,1,False,re-run,False,True,,
+XW_02,o3_high,2,False,re-run,False,True,,
+XW_02,o4_mini,0,False,recorded,False,False,,response not parseable or empty; recorded as a harness or code error
+XW_02,o4_mini,1,False,re-run,False,True,,
+XW_02,o4_mini,2,False,re-run,False,True,,
+XW_02,o4_mini_high,0,False,recorded,False,False,,response not parseable or empty; recorded as a harness or code error
+XW_02,o4_mini_high,1,False,re-run,False,True,,
+XW_02,o4_mini_high,2,False,re-run,False,True,,
+libin2_03,4o,0,False,re-run,False,False,,
+libin2_03,4o,1,False,re-run,False,False,,
+libin2_03,4o,2,False,re-run,False,False,,
+libin2_03,claude3_7,0,False,re-run,False,False,,
+libin2_03,claude3_7,1,False,re-run,False,False,,
+libin2_03,claude3_7,2,False,re-run,False,False,,
+libin2_03,claude3_7_thinking,0,False,re-run,False,False,,
+libin2_03,claude3_7_thinking,1,False,re-run,False,False,,
+libin2_03,claude3_7_thinking,2,False,re-run,False,False,,
+libin2_03,deepseek_chat,0,False,re-run,False,False,,
+libin2_03,deepseek_chat,1,False,re-run,False,False,,
+libin2_03,deepseek_chat,2,False,re-run,False,False,,
+libin2_03,deepseek_r1,0,False,re-run,False,False,,
+libin2_03,deepseek_r1,1,False,re-run,False,False,,
+libin2_03,deepseek_r1,2,False,re-run,False,False,,
+libin2_03,gemini_flash,0,False,re-run,False,False,,
+libin2_03,gemini_flash,1,False,re-run,False,False,,
+libin2_03,gemini_flash,2,False,re-run,False,False,,
+libin2_03,gemini_pro,0,False,re-run,False,True,,
+libin2_03,gemini_pro,1,False,re-run,False,False,,
+libin2_03,gemini_pro,2,False,re-run,False,False,,
+libin2_03,o1,0,False,re-run,False,False,,
+libin2_03,o1,1,False,re-run,False,False,,
+libin2_03,o1,2,False,re-run,False,False,,
+libin2_03,o3,0,False,re-run,False,False,,
+libin2_03,o3,1,False,re-run,False,False,,
+libin2_03,o3,2,False,re-run,False,False,,
+libin2_03,o3_high,0,False,re-run,False,False,,
+libin2_03,o3_high,1,False,re-run,False,False,,
+libin2_03,o3_high,2,False,re-run,False,False,,
+libin2_03,o4_mini,0,False,re-run,False,False,,
+libin2_03,o4_mini,1,False,re-run,False,False,,
+libin2_03,o4_mini,2,False,re-run,False,False,,
+libin2_03,o4_mini_high,0,False,re-run,False,False,,
+libin2_03,o4_mini_high,1,False,re-run,False,False,,
+libin2_03,o4_mini_high,2,False,re-run,False,False,,
+XG_13,4o,0,True,re-run,True,False,True,
+XG_13,4o,1,False,re-run,False,False,False,
+XG_13,4o,2,True,re-run,True,False,False,
+XG_13,claude3_7,0,False,re-run,False,False,False,
+XG_13,claude3_7,1,False,re-run,False,False,False,
+XG_13,claude3_7,2,False,re-run,False,False,False,
+XG_13,claude3_7_thinking,0,False,re-run,False,False,False,
+XG_13,claude3_7_thinking,1,False,re-run,False,False,False,
+XG_13,claude3_7_thinking,2,False,re-run,False,False,False,
+XG_13,gemini_flash,0,False,re-run,False,False,False,
+XG_13,gemini_flash,1,False,re-run,False,False,False,
+XG_13,gemini_flash,2,True,re-run,True,True,True,
+XG_13,gemini_pro,0,True,re-run,True,True,True,
+XG_13,gemini_pro,1,True,re-run,True,True,True,
+XG_13,gemini_pro,2,True,re-run,True,True,True,
+XG_13,o1,0,False,re-run,False,False,False,
+XG_13,o1,1,False,re-run,False,False,False,
+XG_13,o1,2,False,re-run,False,False,False,
+XG_13,o3,0,False,re-run,False,False,False,
+XG_13,o3,1,False,re-run,False,False,False,
+XG_13,o3,2,False,re-run,False,False,False,
+XG_13,o3_high,0,False,re-run,False,False,False,
+XG_13,o3_high,1,False,re-run,False,False,False,
+XG_13,o3_high,2,False,re-run,False,False,False,
+XG_13,o4_mini,0,False,re-run,False,False,False,
+XG_13,o4_mini,1,False,re-run,False,False,False,
+XG_13,o4_mini,2,False,re-run,False,False,False,
+XG_13,o4_mini_high,0,False,re-run,False,False,False,
+XG_13,o4_mini_high,1,False,re-run,False,False,False,
+XG_13,o4_mini_high,2,False,re-run,False,False,False,
+XG_07,4o,0,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5949
+XG_07,4o,1,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5949
+XG_07,4o,2,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5971
+XG_07,claude3_7,0,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5133
+XG_07,claude3_7,1,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5787
+XG_07,claude3_7,2,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5750
+XG_07,claude3_7_thinking,0,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5719
+XG_07,claude3_7_thinking,1,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5719
+XG_07,claude3_7_thinking,2,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5787
+XG_07,gemini_flash,0,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5758
+XG_07,gemini_flash,1,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5719
+XG_07,gemini_flash,2,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5738
+XG_07,gemini_pro,0,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5717
+XG_07,gemini_pro,1,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5717
+XG_07,gemini_pro,2,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5717
+XG_07,o1,0,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.4815
+XG_07,o1,1,True,recorded (MATLAB),True,True,,recorded attenuation ratio 0.3024
+XG_07,o1,2,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.4815
+XG_07,o3,0,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5719
+XG_07,o3,1,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5717
+XG_07,o3,2,True,recorded (MATLAB),True,False,,recorded attenuation ratio 0.3863
+XG_07,o3_high,0,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5971
+XG_07,o3_high,1,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5717
+XG_07,o3_high,2,True,recorded (MATLAB),True,True,,recorded attenuation ratio 0.3024
+XG_07,o4_mini,0,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5719
+XG_07,o4_mini,1,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5716
+XG_07,o4_mini,2,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5949
+XG_07,o4_mini_high,0,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5949
+XG_07,o4_mini_high,1,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5949
+XG_07,o4_mini_high,2,False,recorded (MATLAB),False,False,,recorded attenuation ratio 0.5719

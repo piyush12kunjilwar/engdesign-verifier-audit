@@ -1,0 +1,8 @@
+task,responses,original_passes,fixed_passes,fake_passes_removed,false_fails_recovered,rerun_vs_recorded_mismatches
+ZC_01,36,31,14,17,0,0
+XZ_01,36,24,17,7,0,0
+XW_02,36,0,17,0,17,0
+libin2_03,36,0,1,0,1,0
+XG_13,30,6,4,2,0,0
+XG_07,30,3,2,1,0,0
+TOTAL,204,64,55,27,18,0

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+# Copyrighted source copies, kept local only (see SOURCES.md for URLs and hashes)
+sources/
+# Third-party clone, pinned by commit in README
+vendor/
+# Kept local: working plan (lists local paths) and unsent upstream drafts
+PLAN.md
+drafts/
+.pytest_cache/

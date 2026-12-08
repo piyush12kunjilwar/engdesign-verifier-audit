@@ -1,0 +1,19 @@
+# Python 3.12. Exact versions used to produce the committed CSVs and chart.
+annotated-types==0.8.0
+contourpy==1.4.0
+control==0.10.1
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+numpy==2.2.4
+packaging==26.4
+pillow==13.0.0
+pydantic==2.14.4
+pydantic-core==2.50.5
+pyparsing==3.3.3
+python-dateutil==4.0.0
+scipy==1.18.1
+typing-extensions==4.16.0
+typing-inspection==0.4.5
+tzdata==2026.6
