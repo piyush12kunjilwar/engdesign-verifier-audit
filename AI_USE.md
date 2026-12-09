@@ -24,8 +24,9 @@ the AI departed from its instructions.
   matplotlib. Nothing in MATLAB, Cadence, Vivado, Octave or Icarus was run.
 - **Drafts.** Claude Code drafted the working plan, `writeup.md`, `README.md`, upstream issue
   drafts (14 by hand and 45 assembled from the audit table), a message to the EngDesign authors
-  and a request for an engineer's review. All are drafts for Piyush Kunjilwar to edit. The plan and
-  the unsent drafts are kept out of this repository. Nothing has been posted or sent.
+  and a request for an engineer's review. Piyush Kunjilwar published `writeup.md` and `README.md`
+  in this repository. The plan and the other drafts are kept out of it, and none of them has been
+  posted or sent.
 - **Not drafted by Claude.** Piyush Kunjilwar's "Why Anthropic" answer.
 
 ## What Piyush Kunjilwar did

@@ -1,7 +1,7 @@
 # How much of an engineering-design leaderboard is the verifier?
 
-Draft, 2026-12-08. Not posted or sent. Every number below is read from a CSV in this repo; the
-file is named next to it.
+Piyush Kunjilwar, 2026-12-08. Every number below is read from a CSV in this repo; the file is
+named next to it.
 
 ## The question
 
